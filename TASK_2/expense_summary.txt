@@ -1,0 +1,3 @@
+Total records: 5
+Total expense amount: 112.39
+Highest expense: 46.90 in category Books.

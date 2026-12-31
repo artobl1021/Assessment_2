@@ -1,0 +1,5 @@
+Transport 18.50
+Lunch 12.25
+Books 46.90
+Coffee 4.75
+Internet 29.99

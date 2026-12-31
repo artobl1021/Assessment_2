@@ -1,0 +1,3 @@
+Average temperature: 16.66 Celsius.
+Date with the highest temperature: 2026-11-04.
+Number of days with humidity above 80%: 2
