@@ -1,6 +1,6 @@
 # Assessment 2
 
-A collection of six C++ console applications completed for COMP-1003 Assessment 2.
+A collection of six C++ console applications completed for my second assessment at OPIT.
 
 ## Tasks
 
